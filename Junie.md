@@ -2,34 +2,28 @@
 
 ## Plan a task
 
-Consider the following task:
-
-....
-
-Write a structured plan to perform the task in a .md file in the `tasks/` folder.
-The file should contain a list of logically ordered tasks, grouped into stages for implementation.
-Every stage should have a number and contain no more than a few tasks that can be logically done as a unit.
-It is ok the plan to contain only one stage if it's small enough.
-There should be a placeholder checkbox before each task, to be checked off when completed.
-
-------
-
-Write a structured plan to perform the following task in a .md file in the `tasks/` folder:
+Create a detailed step-by-step plan to:
 
 {
   ...
   ...
 }
 
-The file with the plan should contain a list of logically ordered sub-tasks, grouped into stages for implementation.
-Every stage should have a number and contain no more than a few tasks that can be logically done as a unit.
-It is ok the plan to contain only one stage if it's small enough.
-There should be a placeholder checkbox before each sub-task, to be checked off when completed.
+Write the plan to a .md document file in the `tasks` folder. 
+Split the steps of the plan into logical self-contained stages, number them and order them so that they can be executed separately. 
+The plan may contain only one stage if it's small enough.
+Writing tests should be split between the stages - tests applicable to functionality introduced by a stage should be added at the end of that stage. 
+A stage may contain no tests if it doesn't make sense.
+Prepend every step with a checkbox so it can be marked when done.
+
+Don't write any code yet, just write the plan  
+
+
 
 ## Execute stage of planned task
 
-Analyze the list of tasks in `tasks/auth-login.md` and consider context stored at the of the file.
-Perform the items listed under Stage 3 and mark them as done.
+Analyze the document `tasks/....` and consider context stored at the of the file.
+Perform the items listed under Stage ... and mark them as done.
 Preserve context by adding it to the end of the file, so that you can read it back and continue working on the tasks in the future.
 
 -----
@@ -38,3 +32,8 @@ Analyze the list of tasks in `tasks/auth-login.md` and consider context stored a
 Determine the first stage that needs to be completed and perform it.
 Preserve context by adding it to the end of the file and mention the number of the stage that was just completed, 
 so that you can read it back and continue working on the tasks in the future.
+
+------
+
+Analyze the document `tasks/...` and perform the steps listed in stage ....
+Update the document to mark the steps as done.
