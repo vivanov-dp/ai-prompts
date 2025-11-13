@@ -11,9 +11,7 @@ Create a detailed step-by-step plan to:
 
 Write the plan to a .md document file in the `tasks` folder. 
 Split the steps of the plan into logical self-contained stages, number them and order them so that they can be executed separately. 
-The plan may contain only one stage if it's small enough.
-Writing tests should be split between the stages - tests applicable to functionality introduced by a stage should be added at the end of that stage. 
-A stage may contain no tests if it doesn't make sense.
+Writing tests should be split between the stages - tests applicable to functionality introduced by a stage should be added at the end of that stage, but a stage may contain no tests if it doesn't make sense.
 Prepend every step with a checkbox so it can be marked when done.
 
 Don't write any code yet, just write the plan  
